@@ -1,0 +1,4 @@
+Split,Images,Patients,Studies,Positive_studies,Negative_studies,Legacy_groups,Legacy_mixed_labels,Legacy_mixed_anatomy
+train,28171,8376,10311,4018,6293,8796,658,1238
+val,5830,1795,2149,861,1288,1870,116,238
+test,5999,1795,2194,836,1358,1885,130,257

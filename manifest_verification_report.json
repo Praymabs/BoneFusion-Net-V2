@@ -1,0 +1,59 @@
+{
+  "verification_basis": "Union of the released manifests",
+  "manifest_sha256_matches_notebook11": true,
+  "split_membership_reproduced": true,
+  "counts": [
+    {
+      "split": "train",
+      "images": 28171,
+      "patients": 8376,
+      "studies": 10311,
+      "positive_studies": 4018,
+      "negative_studies": 6293
+    },
+    {
+      "split": "val",
+      "images": 5830,
+      "patients": 1795,
+      "studies": 2149,
+      "positive_studies": 861,
+      "negative_studies": 1288
+    },
+    {
+      "split": "test",
+      "images": 5999,
+      "patients": 1795,
+      "studies": 2194,
+      "positive_studies": 836,
+      "negative_studies": 1358
+    }
+  ],
+  "pairwise_overlap": [
+    {
+      "split_a": "train",
+      "split_b": "val",
+      "shared_patient_ids": 0,
+      "shared_paths": 0,
+      "shared_recorded_md5": 0,
+      "shared_recorded_phash": 2
+    },
+    {
+      "split_a": "train",
+      "split_b": "test",
+      "shared_patient_ids": 0,
+      "shared_paths": 0,
+      "shared_recorded_md5": 0,
+      "shared_recorded_phash": 3
+    },
+    {
+      "split_a": "val",
+      "split_b": "test",
+      "shared_patient_ids": 0,
+      "shared_paths": 0,
+      "shared_recorded_md5": 0,
+      "shared_recorded_phash": 1
+    }
+  ],
+  "distinct_phash_values_shared_across_any_partitions": 4,
+  "limitations": "MD5 and pHash are recorded metadata; raw image bytes not rehashed. Equal pHash is a screening flag, not proof of image identity. The default replay verifies membership from the released cleaned manifests, not the upstream cleaning of raw MURA images."
+}
